@@ -1,0 +1,22 @@
+{
+	"@metadata": {
+		"authors": [
+			"Ucukor"
+		]
+	},
+	"si-panel-videos-title": "Мэдыя:",
+	"si-panel-definitions-title": "Дэфініцыі:",
+	"si-panel-definitions-wikt-iso": "en",
+	"si-panel-definitions-wikt-section-id": "#Анґельская",
+	"si-popup-browse-title": "Прагляд",
+	"si-popup-browse-label": "Пошук",
+	"si-popup-history-title": "Гісторыя",
+	"si-popup-history-empty": "Тут пуста",
+	"si-popup-settings-title": "Налады",
+	"si-popup-settings-uilanguage": "Мова інтэрфэйсу:",
+	"si-popup-settings-uilanguage-help": "Зьмяніць мову інтэрфэйсу карыстальніка.",
+	"si-popup-settings-uilanguage-dropdown": "Зьмяніць мову інтэрфэйсу",
+	"si-popup-settings-choosepanels-definition": "Толькі тэкст слоўніку",
+	"si-popup-settings-choosepanels-both": "Абодва",
+	"si-popup-settings-choosepanels-video": "Толькі падпісаныя відэа"
+}
