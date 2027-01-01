@@ -1,4 +1,4 @@
-module.exports = {
+export default {
 	build: {
 		overwriteDest: true
 	},
@@ -11,7 +11,9 @@ module.exports = {
 		'videos/',
 		'doc/',
 		'README.md',
-		'web-ext-config.js',
+		'web-ext-config.mjs',
+		// Older builds may have left this generated copy in lib/.
+		'lib/oojs.jquery.min.js',
 		'manifest3.json',
 		'tryV3/',
 		'SignIt3/',
