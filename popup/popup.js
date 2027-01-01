@@ -1,4 +1,5 @@
-var browserType = (typeof browser !== 'undefined' && browser.runtime) ? 'firefox' :
+// Chromium also exposes browser.runtime, but uses the service worker.
+var browserType = (typeof browser !== 'undefined' && browser.runtime?.getBrowserInfo) ? 'firefox' :
                   (typeof chrome !== 'undefined' && chrome.runtime) ? 'chrome' :
                   'unknown';
 var browser = (browserType === 'firefox') ? browser : (browserType === 'chrome') ? chrome : unknown;
